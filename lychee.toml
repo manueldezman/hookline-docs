@@ -3,11 +3,6 @@ scheme = ["https", "http"]
 max_retries = 3
 timeout = 20
 
-# GitHub returns 503 when the generated edit links arrive together in CI.
-# Send fewer requests to one host at a time and space them out.
-host_concurrency = 4
-host_request_interval = "500ms"
-
 # Built HTML has root-relative links like /hookline-docs/docs/intro.
 # Resolve them against your site origin (same value as `url` in docusaurus.config.ts).
 base_url = "https://manueldezman.github.io"
