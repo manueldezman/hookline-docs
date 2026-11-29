@@ -20,8 +20,6 @@ Each guide walks one job from start to a result you can check. If you need the m
 
 <SectionCard title="Debug a failed delivery" description="Work through the usual causes of a missing or failing delivery, from DNS and TLS to a handler that returns the wrong status." image="/img/cards/guide-delivery.svg" to="/docs/guides/debug-failures" />
 
-<SectionCard title="Rotate a signing secret" description="Replace an endpoint secret without dropping deliveries, using the two-secret window Hookline provides." image="/img/cards/guide-rotation.svg" to="/docs/guides/signature-rotation" />
-
 <SectionCard title="Migrate from v1" description="Move an integration from the original v1 API to the current version, with the field, header, and retry changes that matter." image="/img/cards/guide-migration.svg" to="/docs/guides/migrate-from-v1" />
 
 </SectionCards>

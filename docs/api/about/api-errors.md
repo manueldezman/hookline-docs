@@ -48,6 +48,7 @@ Include `request_id` when you contact support. It identifies the request in Hook
 | Code | Fix |
 | --- | --- |
 | `invalid_api_key` | Check the `Authorization` header |
+| `invalid_version` | Send a version from [Versioning](./api-versioning.md) |
 | `unknown_event_type` | Send a type from [Event types](./event-types.md) |
 | `endpoint_unreachable` | The URL failed DNS or TLS checks |
 | `duplicate_idempotency_key` | Reuse the original body, or send a new key |

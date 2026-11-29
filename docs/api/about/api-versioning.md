@@ -15,7 +15,7 @@ The path carries the major version, such as `/v2/events`. The `Hookline-Version`
 ## Pinning
 
 ```text
-Hookline-Version: 2026-03-01
+Hookline-Version: 2026-04-01
 ```
 
 Every account has a default version. Set the header on each request to pin a version, or let the account default apply when you omit it.
@@ -46,11 +46,16 @@ A v1 hook and a current endpoint are separate objects with separate secrets, so 
 
 ## Deprecation
 
-Versions stay supported for at least twelve months after a successor ships. Hookline sends a `deprecation` header on responses during the final ninety days.
+Hookline supports the current version and the previous version. When a new dated version ships, the oldest version leaves the supported list. A request that pins a version outside the list returns `400 invalid_version`.
 
-```text
-Deprecation: true
-Sunset: Wed, 01 Apr 2027 00:00:00 GMT
+```json
+{
+  "error": {
+    "code": "invalid_version",
+    "message": "Version 2026-02-10 is not supported.",
+    "request_id": "req_5b1c"
+  }
+}
 ```
 
 ## Checking your version

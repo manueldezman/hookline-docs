@@ -33,8 +33,6 @@ Hookline-Signature: t=1700000000,v1=5257a869e7ecebeda32affa62cdca3fa51cad7e77a0e
 
 Signing the timestamp is what makes replay rejection possible. Reject a request whose `t` is more than five minutes from your clock, because a captured delivery could otherwise be resent indefinitely.
 
-During a rotation window the header carries two `v1` values and either one is valid. [Rotate a signing secret](../../guides/signature-rotation.md) covers the procedure, and [Verify signatures](../../guides/verifying-signatures.md) covers the check itself.
-
 ## Retry schedule
 
 | Attempt | Delay after the previous attempt |

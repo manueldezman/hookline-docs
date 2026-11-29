@@ -14,10 +14,10 @@ Every content change passes through automated gates before it reaches the publis
 | Style and terminology | Vale | Pull request | Errors block the merge |
 | Spelling | codespell | Pull request | Any known misspelling blocks the merge |
 | Front matter | `check-frontmatter.js` (Node) | Pull request | Missing or malformed metadata blocks the merge |
-| Internal links and build | Docusaurus | Pull request and deploy | Any broken internal link blocks the merge and the deploy |
+| Internal links and build | Docusaurus | Pull request | Any broken internal link blocks the merge |
 | Code examples | `check-docs-code-examples.mjs` (Node) | Pull request | Any curl or CLI example that does not match the product blocks the merge |
-| Agent-file parity | `validate-agent-files.js` and Node tests | Pull request and deploy | Any missing or broken agent file blocks the merge and the deploy |
-| External links | Lychee | Pull request and push to `main` | Any dead URL blocks the merge |
+| Agent-file parity | `validate-agent-files.js` and Node tests | Pull request | Any missing or broken agent file blocks the merge |
+| External links | Lychee | Pull request | Any dead URL blocks the merge |
 
 ## What each tool catches
 

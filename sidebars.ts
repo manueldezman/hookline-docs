@@ -14,7 +14,6 @@ const sidebars: SidebarsConfig = {
     {type: 'doc', id: 'guides/index'},
     {type: 'doc', id: 'guides/verifying-signatures'},
     {type: 'doc', id: 'guides/debug-failures'},
-    {type: 'doc', id: 'guides/signature-rotation'},
     {type: 'doc', id: 'guides/migrate-from-v1'},
   ],
   apiSidebar: [

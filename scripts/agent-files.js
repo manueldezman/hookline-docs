@@ -32,7 +32,9 @@ const SITE_URL = (
 ).replace(/\/$/, '');
 
 // Docusaurus strips number prefixes from file and folder names: "01-intro.md" -> "intro".
-const stripPrefix = (s) => s.replace(/^\d+\s*[-_.]+\s*/, '');
+// A date such as "2026-10-14.md" is a name, not a number prefix.
+const stripPrefix = (s) =>
+  /^\d{4}-\d{2}-\d{2}/.test(s) ? s : s.replace(/^\d+\s*[-_.]+\s*/, '');
 
 function listDocFiles(dir = DOCS_DIR) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {

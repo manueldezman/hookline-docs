@@ -52,5 +52,6 @@ test('routes follow Docusaurus rules', () => {
   assert.equal(routeFor(path.join(DOCS_DIR, 'quick-start.md')), '/docs/quick-start');
   assert.equal(routeFor(path.join(DOCS_DIR, '01-guides', 'index.md')), '/docs/guides');
   assert.equal(routeFor(path.join(DOCS_DIR, 'guides', '02-setup.mdx')), '/docs/guides/setup');
+  assert.equal(routeFor(path.join(DOCS_DIR, 'releases', '2026-10-14.md')), '/docs/releases/2026-10-14');
   assert.equal(routeFor(path.join(DOCS_DIR, 'x.md'), { slug: '/custom' }), '/docs/custom');
 });

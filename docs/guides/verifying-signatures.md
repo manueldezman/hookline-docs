@@ -13,7 +13,7 @@ import TabItem from '@theme/TabItem';
 
 # Verify signatures
 
-This guide adds signature verification to a receiver that already accepts Hookline deliveries. You need the endpoint secret from the dashboard, which starts with `whsec_`.
+This guide adds signature verification to a receiver that already accepts Hookline deliveries. You need the endpoint secret, which starts with `whsec_`. Hookline returns it once when you create the endpoint.
 
 The check hashes the timestamp, a period, and the raw request body with that secret, then compares the result with the `v1` value in the header. [Delivery and retries](../api/about/delivery-and-retries.md#signing) explains why the check covers the timestamp and why the comparison must be constant time.
 
@@ -109,13 +109,6 @@ A receiver whose clock drifts past the five minute window rejects valid requests
 
 - Compare the `t` value against the current time on the receiver, not on your laptop
 - Synchronize the host clock and confirm the timezone is not shifting the result
-
-### Fails only after a rotation
-
-During a rotation window Hookline signs with both secrets and sends two `v1` values. A receiver that reads only the first one fails as soon as Hookline signs with the new secret.
-
-- Check every `v1` value, not just the first
-- Keep the old secret until the window closes, then remove it
 
 ### Passes locally, fails in production
 

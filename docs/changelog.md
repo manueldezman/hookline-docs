@@ -1,6 +1,6 @@
 ---
 title: Changelog
-description: Every change to the Hookline API, the dashboard, and the delivery pipeline, newest first.
+description: Every change to the Hookline API, the SDKs, the CLI, and the delivery pipeline, newest first.
 sidebar_position: 7
 depends_on:
   - src/config.js
@@ -9,39 +9,23 @@ depends_on:
 
 # Changelog
 
-Newest first. Each entry says what changed and whether you need to do anything.
+## Introduction
 
-## 2026-10-14
+Hookline publishes a release note for each dated release. Each note explains what changed, how to upgrade, and what you must do before the release takes effect. The changelog covers the API, the SDKs, the CLI, and the delivery pipeline. It does not cover internal changes or unreleased work.
 
-- **Two-secret rotation.** Endpoints can sign with two secrets during a rotation. Start one from the dashboard and both values appear in `Hookline-Signature`. See [Rotate a signing secret](./guides/signature-rotation.md).
-- **Retry timing in the log.** Every delivery reports `next_retry`, so a failed attempt shows when the next one is due.
-- No action required.
+## Versioning
 
-## 2026-08-03
+Hookline uses dated versions in the `YYYY-MM-DD` format. A new dated version ships when a change alters behavior your code can observe. That covers new required fields, changed defaults, and renamed response properties. Additive changes do not need a new version. See [Versioning](./api/about/api-versioning.md).
 
-- **New event types.** `payout.returned` fires when a bank returns a payout, and `endpoint.disabled` fires before Hookline stops delivering to a failing endpoint. Subscribe through [Endpoints](./api/endpoints/index.md).
-- **Wildcard subscriptions.** `invoice.*` matches every invoice type. A wildcard still matches one prefix only.
+## Releases
 
-## 2026-05-19
-
-- **Six retries over 24 hours.** The schedule grew from four attempts to six, with the last two at 6 and 24 hours. See [Delivery and retries](./api/about/delivery-and-retries.md).
-- **Attempt header.** Every delivery now reports `Hookline-Attempt`, counted from 1.
-
-## 2026-03-01
-
-- **Version 2026-03-01.** New accounts default to this version. Pin it with the `Hookline-Version` header. See [Versioning](./api/about/api-versioning.md).
-- **Python SDK 2.0.** The SDK adds idempotency keys and a signature helper. See [Python SDK](./tools/sdk-python.md).
-
-## 2026-02-10
-
-- **API v2.** Every resource moved from `/v1` to `/v2`, with `/v2/endpoints` replacing `/v1/hooks`. Dated versions stay the same, and `Hookline-Version` still selects one.
-- **v1 sunset.** The v1 API stops accepting requests on April 1, 2027. See [Migrate from v1](./guides/migrate-from-v1.md).
-- **Action required.** Update base URLs and the endpoint path before the sunset.
-
-## 2025-11-20
-
-- **Delivery log.** Hookline records every attempt for thirty days, and you can query it by endpoint, type, and status. See [Delivery log](./api/deliveries/index.md).
-
-## 2025-06-02
-
-- **Signature header rename.** `X-Hookline-Signature` became `Hookline-Signature`, and the signature now covers the timestamp as well as the body. The old header stays supported for twelve months. See [Migrate from v1](./guides/migrate-from-v1.md).
+| Release | Date | Summary | Release note |
+| --- | --- | --- | --- |
+| `2026-10-14` | October 14, 2026 | Retry timing in the log | [Release note](./releases/2026-10-14.md) |
+| `2026-08-03` | August 3, 2026 | New event types and wildcard subscriptions | [Release note](./releases/2026-08-03.md) |
+| `2026-05-19` | May 19, 2026 | Six attempts and the attempt header | [Release note](./releases/2026-05-19.md) |
+| `2026-04-01` | April 1, 2026 | New default API version | [Release note](./releases/2026-04-01.md) |
+| `2026-03-01` | March 1, 2026 | API version 2026-03-01 and Python SDK 2.0 | [Release note](./releases/2026-03-01.md) |
+| `2026-02-10` | February 10, 2026 | API v2 and the v1 sunset | [Release note](./releases/2026-02-10.md) |
+| `2025-11-20` | November 20, 2025 | Delivery log | [Release note](./releases/2025-11-20.md) |
+| `2025-06-02` | June 2, 2025 | Signature header rename | [Release note](./releases/2025-06-02.md) |
