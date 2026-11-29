@@ -23,7 +23,7 @@ Hookline uses dated versions in the `YYYY-MM-DD` format. A new dated version shi
 | --- | --- | --- | --- |
 | `2026-10-14` | October 14, 2026 | Retry timing in the log | [Release note](./releases/2026-10-14.md) |
 | `2026-08-03` | August 3, 2026 | New event types and wildcard subscriptions | [Release note](./releases/2026-08-03.md) |
-| `2026-05-19` | May 19, 2026 | Six attempts over 24 hours and the attempt header | [Release note](./releases/2026-05-19.md) |
+| `2026-05-19` | May 19, 2026 | Six attempts and the attempt header | [Release note](./releases/2026-05-19.md) |
 | `2026-04-01` | April 1, 2026 | New default API version | [Release note](./releases/2026-04-01.md) |
 | `2026-03-01` | March 1, 2026 | API version 2026-03-01 and Python SDK 2.0 | [Release note](./releases/2026-03-01.md) |
 | `2026-02-10` | February 10, 2026 | API v2 and the v1 sunset | [Release note](./releases/2026-02-10.md) |

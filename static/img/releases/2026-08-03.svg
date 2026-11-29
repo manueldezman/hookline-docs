@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<title id="t">Hookline release 2026-08-03</title>
+<desc id="d">Hookline release notes banner for 2026-08-03. New event types and wildcard subscriptions.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="0.55" stop-color="#161338"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient>
+<linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#4338CA"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.6" stop-color="#4F46E5" stop-opacity="0.5"/><stop offset="1" stop-color="#4F46E5" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4F46E5" stop-opacity="0.4"/><stop offset="1" stop-color="#4F46E5" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="60" height="50" patternUnits="userSpaceOnUse"><path d="M60 0H0V50" fill="none" stroke="#818CF8" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="400" fill="url(#bg)"/>
+<rect width="1200" height="400" fill="url(#grid)" opacity="0.09"/>
+<circle cx="1010" cy="40" r="330" fill="url(#glow)"/>
+<rect width="1200" height="4" fill="url(#rule)"/>
+<g opacity="0.5" fill="none" stroke="#818CF8" stroke-width="2" stroke-dasharray="5 12" stroke-linecap="round">
+<path d="M860 332 C 950 332 960 232 1040 232 S 1130 142 1210 130"/>
+<path d="M860 356 C 970 356 1000 276 1090 276 S 1160 206 1210 198"/>
+</g>
+<g fill="#22D3EE"><circle cx="1040" cy="232" r="7"/><circle cx="1140" cy="180" r="5" opacity="0.75"/><circle cx="1180" cy="150" r="4" opacity="0.5"/></g>
+<g transform="translate(72 54) scale(0.875)">
+<rect width="64" height="64" rx="14" fill="url(#mark)"/>
+<path d="M42 16V38A10 10 0 0 1 22 38" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22" cy="25" r="4.5" fill="#22D3EE"/>
+</g>
+<text x="148" y="94" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="600" fill="#E2E8F0">Hookline</text>
+<text x="74" y="186" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#67E8F9">RELEASE NOTES</text>
+<text x="70" y="270" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-1" fill="#FFFFFF">2026-08-03</text>
+<text x="74" y="316" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#C7D2FE">New event types and wildcard subscriptions.</text>
+</svg>
