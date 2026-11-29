@@ -55,5 +55,5 @@ Example.
 
 ## Secrets
 
-Hookline returns the `secret` field once, when it creates the endpoint. It never returns it again. If you lose it, start a rotation from the dashboard. Rotating keeps the old secret active until you finish, so Hookline does not reject any delivery during the switch.
+Hookline returns the `secret` field once, when it creates the endpoint. It never returns it again. If you lose it, create a new endpoint and delete the old one. The new endpoint has a new secret and a new ID.
 

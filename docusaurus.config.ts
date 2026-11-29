@@ -11,6 +11,10 @@ const ORIGIN =
    domain root. Netlify sets SITE_BASE_URL=/ in netlify.toml. */
 const BASE_URL = process.env.SITE_BASE_URL || `/${site.repo}/`;
 const REPO_URL = `https://github.com/${site.githubUser}/${site.repo}`;
+/* The edit link points at the branch that built the page. On a pull request,
+   that is the head branch, so a new page resolves before it merges. */
+const EDIT_BRANCH =
+  process.env.GITHUB_HEAD_REF || process.env.BRANCH || 'main';
 
 const config: Config = {
   title: site.title,
@@ -71,7 +75,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
-          editUrl: `${REPO_URL}/tree/main/`,
+          editUrl: `${REPO_URL}/tree/${EDIT_BRANCH}/`,
         },
         blog: false,
         theme: {
